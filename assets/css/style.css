@@ -531,6 +531,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 0.5rem); }
 .block-name small { display: block; color: var(--muted); font-weight: 400; font-size: 0.85rem; }
 
 .block .button { padding: 0.4rem 1rem; font-size: 0.875rem; white-space: nowrap; }
+.block-buttons { display: flex; gap: 0.5rem; flex-wrap: wrap; }
 
 @media (max-width: 760px) {
   .page-head { padding: 2.25rem 0 1rem; }
